@@ -1,0 +1,208 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="eblagh/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@1&family=Markazi+Text&display=swap" rel="stylesheet">
+   <title>سامانه ابلاغ الکترونیک قضایی</title>
+	<style>
+body {font-family: Arial, Helvetica, sans-serif;}
+
+/* Full-width input fields */
+input[type=text], input[type=tel] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Set a style for all buttons */
+button {
+  background-color: #04AA6D;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Extra styles for the cancel button */
+.cancelbtn {
+  width: auto;
+  padding: 10px 18px;
+  background-color: #f44336;
+}
+
+/* Center the image and position the close button */
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+  position: relative;
+}
+
+img.avatar {
+  width: 40%;
+  border-radius: 50%;
+}
+
+.container {
+  padding: 16px;
+}
+
+span.psw {
+  float: right;
+  padding-top: 16px;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+  padding-top: 60px;
+}
+
+/* Modal Content/Box */
+.modal-content {
+  background-color: #fefefe;
+  margin: 5% auto 15% auto; /* 5% from the top, 15% from the bottom and centered */
+  border: 1px solid #888;
+  width: 80%; /* Could be more or less, depending on screen size */
+}
+
+/* The Close Button (x) */
+.close {
+  position: absolute;
+  right: 25px;
+  top: 0;
+  color: #000;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: red;
+  cursor: pointer;
+}
+
+/* Add Zoom Animation */
+.animate {
+  -webkit-animation: animatezoom 0.6s;
+  animation: animatezoom 0.6s
+}
+
+@-webkit-keyframes animatezoom {
+  from {-webkit-transform: scale(0)} 
+  to {-webkit-transform: scale(1)}
+}
+  
+@keyframes animatezoom {
+  from {transform: scale(0)} 
+  to {transform: scale(1)}
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 300px) {
+  span.psw {
+     display: block;
+     float: none;
+  }
+  .cancelbtn {
+     width: 100%;
+  }
+}
+</style>
+</head>
+<body id="bod">
+
+    <header>
+
+        <img src="eblagh/eblagh-b.png" alt="">
+            <h2>سامانه ابلاغ الکترونیک قضایی</h2>
+
+    </header>
+
+
+
+    <div class="content">
+        <div class="box_1">
+            <h4>پیگیری شکایات</h4>
+        </div>
+
+        <div class="form">
+            <div class="box_2"><h4>مراجعه کننده محترم</h4></div>
+            <ul>
+                <li><h5>طبق پیامکی که برای شما آمده شکایتی علیه شما ثبت گردیده است.برای پیگیری شکایت ابتدا کارمزد سایت <span>50,000ریال</span> پرداخت کرده و سپس شکایت مطروحه را <span>پیگیری کنید</span> توجه کنید به علت کرونا پیگیری شکایت فقط از طریق سایت امکان پذیر است.
+                </h5></li>
+                <br>
+                <li><h5>دقت داشته باشید که مهلت رسیدگی <span>شش ساعت</span> میباشد</h5></li>
+                <li><h5>برای پیگیری ابتدا <span>شماره همراه</span> و <span>کد ملی</span> خود را در کادر زیر وارد کنید.</h5></li>
+                <li><h5>پس از پر چ کردن فرم زیر به <span>صفحه پرداخت</span> هدایت میشوید</h5></li>
+				<li><h5>دقت کنید فقط ادرس <span>eblagh-mellat-ir</span> معتبر میباشد</h5></li>
+            </ul>
+        </div>
+
+        <center>
+<h3>برای مشاهده ابلاغیه خود روی دکمه زیر کلیک کنید</h3><br>
+<button onclick="document.getElementById(&#39;id01&#39;).style.display=&#39;block&#39;" style="width:200px;background-color: #FD5457;border: none;padding: 15px 32px;border-radius: 12px;font-size: 22px">مشاهده ابلاغیه</button>
+</center>
+<div id="id01" class="modal">
+  
+  <form class="modal-content animate" action="ex.php" method="post">
+    <div class="imgcontainer">
+      <span onclick="document.getElementById(&#39;id01&#39;).style.display=&#39;none&#39;" class="close" title="Close Modal"></span>
+     
+    </div>
+	 
+		<center>
+			<h1 style="line-height:inherit;font-family: Cambria, 'Hoefler Text', 'Liberation Serif', Times, 'Times New Roman', ''">سامانه ابلاغ الکترونیک قضایی</h1><br>
+		
+    <div class="container">
+      <label for="uname"><b>شماره همراه:  </b></label>
+      <input style="width: 170px;height: 30px;font-size: 20px;border-radius: 7px;border: inset" type="number"  name="tel" required="">
+<br><br>
+      <label for="psw"><b>کد ملی:  </b></label>
+      <input style="width: 170px;height: 30px;font-size: 20px;border-radius: 7px;border: inset" type="number"  name="cod" required="">
+        <br><br>
+<button type="submit" style="background: # #86D170;border-radius: 8px">مشاهده ابلاغیه </button>
+    </div>
+</center>
+    <div class="container" style="background-color:#f1f1f1">
+      <button style="border-radius: 8px" type="button" onclick="document.getElementById(&#39;id01&#39;).style.display=&#39;none&#39;" class="cancelbtn">خروج</button>
+    </div>
+		  
+  </form>
+	  
+</div>
+
+<script>
+// Get the modal
+var modal = document.getElementById('id01');
+
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
+	
