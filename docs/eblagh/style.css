@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: 200;
+    font-family: 'Amiri', serif;
+    font-family: 'Markazi Text', serif;
+    direction: rtl;
+}
+
+.row{
+    width: 87%;
+    margin: 0px auto;
+}
+header{
+    background: rgb(173, 174, 177);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+header img{
+    width: 60px;
+    margin: 0px 30px;
+}
+header h2{
+    font-size: 20px;
+}
+
+.content{
+    margin: 100px auto;
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    background: rgb(234, 247, 255);
+    position: relative;
+}
+.box_1{
+    position: absolute;
+    right: 80px;
+    top: -15px;
+    border-radius: 6px;
+    border: 3px solid #fff;
+    padding: 5px;
+    text-align: center;
+    width: 100px;
+    background-color: rgb(252, 235, 206);
+}
+
+.form{  
+        border-radius: 15px;
+        border: 2px solid rgb(144, 171, 196);
+        margin: 80px auto;
+        width: 90%;
+        background-color: #fff;
+        line-height: 30px;
+        
+}
+.box_2{
+    top: 63px;
+    right: 80px;
+    position: absolute;
+    border-radius: 6px;
+    border: 3px solid;
+    border: none;
+    padding: 5px;
+    text-align: center;
+    width: 150px;
+    background-color: rgb(153, 175, 189);
+}
+
+.form ul{
+    margin: 30px 20px;
+}span{
+    color: red;
+    font-weight: bold;
+}
+.informaition{
+    line-height: 45px;
+    position: relative;
+    margin: 0px 50px;
+}
+.send{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 80px;
+    top: 0px;
+}
+.send input{
+    margin: 5px 0px;
+    padding: 10px;
+    text-align: center;
+    border: none;
+    outline: none;
+    border-left: 20px solid #d8d8d8;
+}
+button{
+    outline: none;
+    background: rgb(52, 197, 255);
+    margin: 20px 80px;
+    border: none;
+    padding: 5px 42px;
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.address{
+    width: 300px;
+    position: absolute;
+    left: 0px;
+}
+.address span{
+
+    color: turquoise;
+    padding: 0px 5px;
+
+}
+@media screen and (max-width: 750px){
+    
+
+    .address{
+           
+       position: relative;
+       bottom: 50px;         
+    }
+    
+    .informaition{
+        margin-right: 20px;
+    }
+    button{
+        margin-top: -50px;
+        display: block;
+        text-align: center;
+        width: 150px;
+        font-size: 15px;
+    }
+
+    .lab{
+        position: relative;
+        bottom: 45px;
+        width: 80px;   
+    }
+
+
+}
+.call , .user{
+    width: 15px;
+    position: absolute;
+}
+.call{
+    left: 0px;
+    top: 25%;
+    margin: 0px 2px;
+    transform: translateY(-50%);
+}
+.user{
+    left: 0px;
+    top: 70%;
+    margin: 4px 2px;
+    transform: translateY(-50%);
+}
+
+@media screen and (max-width: 500px){
+    
+
+    .address{
+            margin: 0px auto;
+            position: relative;
+            bottom: 50px;         
+    }
+
+
+}
